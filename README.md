@@ -2,8 +2,6 @@
 
 I build systems for AI-native storytelling, creative production, and personal agents.
 
-写故事，也做让故事能够稳定生产出来的工具。
-
 My work sits between writing, directing, software, and operations. I am interested in the point where a creative judgment becomes a repeatable production method without losing the intent that made it useful.
 
 Most of my production systems are private. The public repositories here are the reusable parts: methods, tools, experiments, and repair notes.
